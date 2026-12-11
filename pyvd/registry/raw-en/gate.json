@@ -1,0 +1,49 @@
+{
+  "agent_id": "gate",
+  "team": "nuls",
+  "connections": [
+    {
+      "id": "codr0-mcp",
+      "type": "mcp",
+      "endpoint": "http://127.0.77.1:7100/mcp/",
+      "access": "granted",
+      "risk": "GREEN",
+      "l2": "L2/mcp-codr0.md",
+      "battery_cost": 1.0
+    },
+    {
+      "id": "uac-gate",
+      "type": "http",
+      "endpoint": "http://127.0.77.1:7010/uac/request",
+      "access": "granted",
+      "risk": "GREEN",
+      "l2": "L2/uac-protocol.md",
+      "battery_cost": 1.0
+    }
+  ],
+  "gateways": [
+    {
+      "domain": "0n.ykno.ir",
+      "access": "granted",
+      "risk": "GREEN",
+      "budget_cost": 0.0,
+      "battery_cost": 1.0
+    }
+  ],
+  "catalog": [
+    {
+      "id": "local-shell",
+      "kind": "native_tool",
+      "access": "uac_required",
+      "risk": "RED",
+      "battery_cost": 15.0
+    },
+    {
+      "id": "file-ops",
+      "kind": "native_tool",
+      "access": "uac_required",
+      "risk": "YELLOW",
+      "battery_cost": 5.0
+    }
+  ]
+}

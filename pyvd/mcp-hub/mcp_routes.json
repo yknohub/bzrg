@@ -1,0 +1,14 @@
+{
+  "backends": {
+    "scout": {
+      "enabled": false,
+      "url": "http://127.0.77.1:7102",
+      "type": "rest_bridge"
+    },
+    "gw": {
+      "url": "http://127.0.77.1:7100/mcp/v1?channel=mcpv2",
+      "enabled": true,
+      "description": "Modular MCP Out Gateway"
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "bot": "uac-bot",
+  "agents": [
+    "uac/gatekeeper",
+    "ops/swp"
+  ]
+}

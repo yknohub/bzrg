@@ -1,0 +1,28 @@
+{
+  "title": "🧠 طراح و معمار (planner)",
+  "menu_cmd": "menu_planner",
+  "keywords": [
+    "پلن",
+    "برنامه",
+    "طراحی",
+    "معماری",
+    "تسک",
+    "نقشه",
+    "plan",
+    "planner"
+  ],
+  "buttons": [
+    [
+      {
+        "text": "🧰 شکستن تسک (task_breakdown)",
+        "tool": "task_breakdown"
+      }
+    ]
+  ],
+  "commands": {
+    "cmd_plan": {
+      "desc": "تبدیل هدف به چک‌لیست مرحله‌به‌مرحله",
+      "tool": "task_breakdown"
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "agent": "muss/codr",
+  "tools": [
+    "code_search"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "agent": "muss/dbugr",
+  "tools": [
+    "quick_audit",
+    {
+      "name": "issue_list",
+      "description": "List bugs or suggestions filtered by kind/status"
+    },
+    {
+      "name": "issue_export",
+      "description": "Export issues as text or PDF via wkhtmltopdf (images returned separately)"
+    },
+    {
+      "name": "issue_set_status",
+      "description": "Update issue status (open|fixed|wontfix)"
+    }
+  ]
+}

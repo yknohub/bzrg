@@ -1,0 +1,25 @@
+{
+  "users": {
+    "admin": {
+      "name": "Admin",
+      "role": "owner",
+      "enabled": true,
+      "default_core": "forge",
+      "max_history": 20
+    },
+    "user2": {
+      "name": "User 2",
+      "role": "member",
+      "enabled": true,
+      "default_core": "forge",
+      "max_history": 15
+    },
+    "user3": {
+      "name": "User 3",
+      "role": "member",
+      "enabled": false,
+      "default_core": "prism",
+      "max_history": 15
+    }
+  }
+}

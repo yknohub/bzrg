@@ -1,0 +1,262 @@
+[
+  {
+    "bot": "uac-bot",
+    "label": "UAC (Governance)",
+    "service": "bzrg-uac",
+    "env_path": "/srv/bzrg/teams/atsh/uac/.env",
+    "env_key": "UAC_BOT_TOKEN",
+    "bio": "CCIL Unified Access Control | Governance, Token Vault, Battery & Gatekeeper",
+    "description": "CCIL Governance Core (UAC). Manages agent permissions, MCPv battery & shifts, Token Vault, Gate logs, SWP backups, and system debugger.",
+    "intro": "🛡️ سلام! به هستهٔ حاکمیت <b>UAC</b> خوش آمدید.\nاز این پنل می‌توانید مجوز تیم‌ها، باتری کانال‌های MCPv، خزانه توکن‌ها، بات‌ها، بکاپ SWP و دیباگر را مدیریت کنید.",
+    "commands": [
+      {
+        "command": "start",
+        "description": "Open UAC Home Panel"
+      },
+      {
+        "command": "notif",
+        "description": "View notifications & approvals"
+      },
+      {
+        "command": "logs",
+        "description": "Browse UAC gate logs"
+      },
+      {
+        "command": "dbugr",
+        "description": "Open system debugger"
+      },
+      {
+        "command": "close",
+        "description": "Close current session"
+      }
+    ]
+  },
+  {
+    "bot": "muss-spokesperson",
+    "label": "Mussa (Muss Spokesperson)",
+    "service": "bzrg-muss-spokesperson",
+    "env_path": "/srv/bzrg/teams/aabb/spokesperson/.env",
+    "env_key": "MUSS_BOT_TOKEN",
+    "bio": "Muss Team Gateway | Research, Strategy & Coordination",
+    "description": "Official spokesperson for Team Muss (Research, Planning, Coding & FileOps). Coordinates sessions, reports milestones, and routes team tasks.",
+    "intro": "🧠 سلام! من <b>موسا (سخنگوی تیم موسز)</b> هستم.\nاعلان‌های شروع/پایان نشست‌ها، هماهنگی پژوهش و گزارش‌های تیم موسز اینجا ثبت می‌شوند.",
+    "commands": [
+      {
+        "command": "start",
+        "description": "Team Muss overview"
+      },
+      {
+        "command": "status",
+        "description": "Check Muss team status"
+      },
+      {
+        "command": "close",
+        "description": "Close active session"
+      }
+    ]
+  },
+  {
+    "bot": "nuls-spokesperson",
+    "label": "Nuls (Nuls Spokesperson)",
+    "service": "bzrg-nuls-spokesperson",
+    "env_path": "/srv/bzrg/teams/baad/spokesperson/.env",
+    "env_key": "NULS_BOT_TOKEN",
+    "bio": "Nuls Team Gateway | Execution, Infra & Intelligence",
+    "description": "Official spokesperson for Team Nuls (Forge, Intel, Prism, Ops). Tracks execution pipelines, worker health, and cross-team handoffs.",
+    "intro": "⚙️ سلام! من <b>نالز (سخنگوی تیم نالز)</b> هستم.\nگزارش‌های اجرایی، وضعیت ورکرها و هماهنگی تیم نالز از اینجا مدیریت می‌شود.",
+    "commands": [
+      {
+        "command": "start",
+        "description": "Team Nuls overview"
+      },
+      {
+        "command": "status",
+        "description": "Check Nuls team status"
+      },
+      {
+        "command": "close",
+        "description": "Close active session"
+      }
+    ]
+  },
+  {
+    "bot": "codr-bot",
+    "label": "Codr (Code, Plan & Debug)",
+    "service": "bzrg-codr-bot",
+    "env_path": "/srv/bzrg/teams/aabb/codr-bot/.env",
+    "env_key": "BOT_TOKEN",
+    "bio": "CCIL Engineering Bot | Code Search, Planning & Live Debugging",
+    "description": "Engineering & Diagnostics bot for CCIL. Supports code search, task planning, live system audits, and direct Muse (MCPv) / 9Router chat.",
+    "intro": "💻 سلام! به ربات مهندسی <b>Codr</b> خوش آمدید.\nمی‌توانید مستقیم دربارهٔ کد و سرور گفتگو کنید یا از دستورهای سریع برای جستجوی کد، برنامه‌ریزی و دیباگ استفاده کنید.",
+    "commands": [
+      {
+        "command": "start",
+        "description": "Open Codr control panel"
+      },
+      {
+        "command": "panel",
+        "description": "Open department super panel"
+      },
+      {
+        "command": "history",
+        "description": "View chat session history"
+      },
+      {
+        "command": "new",
+        "description": "Start a new chat session"
+      },
+      {
+        "command": "close",
+        "description": "Close & export current session"
+      },
+      {
+        "command": "cmd_codesearch",
+        "description": "Search codebase"
+      },
+      {
+        "command": "cmd_audit",
+        "description": "Run quick system audit"
+      }
+    ]
+  },
+  {
+    "bot": "feynr-bot",
+    "label": "Feynr (PaperBot & Feynman)",
+    "service": "bzrg-feynr-bot",
+    "env_path": "/srv/bzrg/teams/aabb/feynr-bot/.env",
+    "env_key": "BOT_TOKEN",
+    "bio": "CCIL Scientific Research Bot | DOI Lookup, PDF Chunking & Feynman Explainer",
+    "description": "Scientific paper analysis & Feynman learning bot. Fetches papers by DOI, chunks PDFs, builds concept trees, and publishes summaries.",
+    "intro": "📚 سلام! به ربات پژوهش علمی <b>Feynr</b> خوش آمدید.\nلینک یا DOI مقاله بفرستید تا متادیتا، دانلود PDF، بخش‌بندی علمی، درخت مفاهیم فاینمن و خلاصهٔ آن را برایتان آماده کنم.",
+    "commands": [
+      {
+        "command": "start",
+        "description": "Open Feynr research panel"
+      },
+      {
+        "command": "panel",
+        "description": "Open department super panel"
+      },
+      {
+        "command": "history",
+        "description": "View chat session history"
+      },
+      {
+        "command": "new",
+        "description": "Start a new chat session"
+      },
+      {
+        "command": "close",
+        "description": "Close & export current session"
+      },
+      {
+        "command": "cmd_doi",
+        "description": "Lookup paper metadata by DOI"
+      },
+      {
+        "command": "cmd_explain",
+        "description": "Feynman step-by-step explanation"
+      }
+    ]
+  },
+  {
+    "bot": "crawlr-bot",
+    "label": "Crawlr (Web & GitHub Intel)",
+    "service": "bzrg-crawlr-bot",
+    "env_path": "/srv/bzrg/teams/aabb/crawlr-bot/.env",
+    "env_key": "BOT_TOKEN",
+    "bio": "CCIL Web Intelligence Bot | URL Extraction, Link Mapping & GitHub Search",
+    "description": "Web & repository intelligence bot. Extracts clean content from URLs, maps site links, and searches GitHub repositories.",
+    "intro": "🕷️ سلام! به ربات هوش وب <b>Crawlr</b> خوش آمدید.\nآدرس صفحه یا مخزن گیتهاب را بفرستید تا محتوای تمیز، نقشهٔ لینک‌ها یا تحلیل فنی آن را استخراج کنم.",
+    "commands": [
+      {
+        "command": "start",
+        "description": "Open Crawlr panel"
+      },
+      {
+        "command": "panel",
+        "description": "Open department super panel"
+      },
+      {
+        "command": "history",
+        "description": "View chat session history"
+      },
+      {
+        "command": "new",
+        "description": "Start a new chat session"
+      },
+      {
+        "command": "close",
+        "description": "Close & export current session"
+      },
+      {
+        "command": "cmd_crawl",
+        "description": "Extract clean content from URL"
+      },
+      {
+        "command": "cmd_gh",
+        "description": "Search GitHub repositories"
+      }
+    ]
+  },
+  {
+    "bot": "blendr-bot",
+    "label": "Blendr (Files, Media & Podcasts)",
+    "service": "bzrg-blendr-bot",
+    "env_path": "/srv/bzrg/teams/aabb/blendr-bot/.env",
+    "env_key": "BOT_TOKEN",
+    "bio": "CCIL Studio Bot | Document Packing, HTML Reader, Media & Podcasts",
+    "description": "Content & media studio bot. Generates structured documents, HTML readers, podcasts, and handles image conversions.",
+    "intro": "🎨 سلام! به استودیوی محتوا <b>Blendr</b> خوش آمدید.\nبرای ساخت بسته‌های متنی، فایل HTML، تبدیل تصویر یا تولید پادکست پیام یا فایل خود را بفرستید.",
+    "commands": [
+      {
+        "command": "start",
+        "description": "Open Blendr studio panel"
+      },
+      {
+        "command": "panel",
+        "description": "Open department super panel"
+      },
+      {
+        "command": "history",
+        "description": "View chat session history"
+      },
+      {
+        "command": "new",
+        "description": "Start a new chat session"
+      },
+      {
+        "command": "close",
+        "description": "Close & export current session"
+      },
+      {
+        "command": "cmd_html",
+        "description": "Generate HTML reader pack"
+      },
+      {
+        "command": "cmd_podcast",
+        "description": "Generate podcast audio"
+      }
+    ]
+  },
+  {
+    "bot": "daily-bot",
+    "label": "بات روزمرگی",
+    "service": "bzrg-dailybot",
+    "env_path": "/srv/bzrg/teams/atsh/uac/.env",
+    "env_key": "PUB_PUBLIC_BOT_TOKEN",
+    "bio": "بات روزمرگی CCIL | گفتگو و انبار رسانه",
+    "description": "بات روزمرگی CCIL؛ دستیار گفتگو، جستجو و دریافت فایل از انبار",
+    "intro": "👋 سلام! به <b>بات روزمرگی</b> خوش آمدید.",
+    "commands": [
+      {
+        "command": "start",
+        "description": "شروع و نمایش منو"
+      },
+      {
+        "command": "fetch",
+        "description": "دریافت فایل از انبار رسانه"
+      }
+    ]
+  }
+]

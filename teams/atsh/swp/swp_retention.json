@@ -1,0 +1,17 @@
+{
+  "notifications_db_days": 14,
+  "jsonl_logs_keep_rotated": 1,
+  "tmp_dumps_hours": 24,
+  "digests_local_days": 30,
+  "core_keepers": {
+    "policy": "keep",
+    "weekly_cold_upload": true,
+    "paths": [
+      "/srv/bzrg/teams/aabb/daily/digests",
+      "/srv/bzrg/agents",
+      "/srv/bzrg/teams/atsh/history/uac.db",
+      "/srv/bzrg/teams/atsh/history/swp.db"
+    ]
+  },
+  "other_orphans_quarantine_days": 7
+}

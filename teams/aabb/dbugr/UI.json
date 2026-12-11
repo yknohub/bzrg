@@ -1,0 +1,67 @@
+{
+  "title": "🛠️ دیباگر و بازرس سیستم (dbugr)",
+  "menu_cmd": "menu_dbugr",
+  "keywords": [
+    "دیباگ",
+    "خطا",
+    "ارور",
+    "روت",
+    "لاگ",
+    "هیستوری",
+    "تست",
+    "بازرسی",
+    "debug",
+    "dbugr",
+    "root"
+  ],
+  "buttons": [
+    [
+      {
+        "text": "🛡️ حالت dbugr (پروژه)",
+        "cmd": "cmd_dbugr"
+      },
+      {
+        "text": "🔥 حالت dbugr(root)",
+        "cmd": "cmd_dbugrroot"
+      }
+    ],
+    [
+      {
+        "text": "📜 هیستوری و تغییرات",
+        "cmd": "cmd_dbghist"
+      },
+      {
+        "text": "🧪 تست خودکار سیستم",
+        "cmd": "cmd_selftest"
+      }
+    ],
+    [
+      {
+        "text": "🧰 اسکن سریع (quick_audit)",
+        "tool": "quick_audit"
+      }
+    ]
+  ],
+  "commands": {
+    "cmd_dbugr": {
+      "desc": "تغییر به حالت محدود به پروژه (dbugr)",
+      "uac_action": "mode_dbg"
+    },
+    "cmd_dbugrroot": {
+      "desc": "ارتقا به حالت کل سرور dbugr(root)",
+      "uac_action": "mode_root"
+    },
+    "cmd_dbghist": {
+      "desc": "مشاهده هیستوری دستورات و فایل‌های تغییریافته",
+      "uac_action": "hist"
+    },
+    "cmd_selftest": {
+      "desc": "اجرای تست خودکار سلامت سیستم",
+      "uac_action": "selftest"
+    },
+    "cmd_audit": {
+      "desc": "اسکن سریع فایل‌های پوشه",
+      "tool": "quick_audit"
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "dashboard_msg_id": 15,
+  "last_run": "2026-12-06 00:46 UTC",
+  "status": "ok",
+  "repos": {
+    "core_private": "synced_github",
+    "core_public_release": "✅ سینک کامل با GitHub",
+    "personal_memory": "synced_github",
+    "yearly_history": "synced_github"
+  },
+  "sent_items": [
+    "GitHub/core_private (00:46)",
+    "GitHub/personal_memory (00:18)",
+    "GitHub/core_public_release (16:32)",
+    "GitHub/core_private (16:32)",
+    "GitHub/core_public_release (16:24)",
+    "GitHub/core_private (16:24)",
+    "GitHub/core_public_release (16:23)",
+    "GitHub/core_private (16:23)",
+    "GitHub/core_public_release (16:19)",
+    "GitHub/core_public_release (16:19)",
+    "GitHub/core_public_release (16:18)",
+    "GitHub/core_private (16:17)",
+    "GitHub/core_public_release (16:17)",
+    "GitHub/core_public_release (16:16)",
+    "GitHub/core_public_release (16:13)",
+    "GitHub/core_private (16:13)",
+    "GitHub/core_public_release (16:12)",
+    "GitHub/core_private (16:12)",
+    "GitHub/yearly_history (16:12)",
+    "GitHub/personal_memory (16:12)"
+  ],
+  "pending_items": [],
+  "errors": []
+}

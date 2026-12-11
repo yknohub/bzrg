@@ -1,0 +1,10 @@
+{
+  "agent": "intel/paperbot",
+  "tools": [
+    "doi_lookup",
+    "paper_fetch",
+    "paper_chunk",
+    "paper_podcast",
+    "pdf_download"
+  ]
+}

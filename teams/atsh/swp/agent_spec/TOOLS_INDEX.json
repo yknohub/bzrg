@@ -1,0 +1,13 @@
+{
+  "agent": "ops/swp",
+  "tools": [
+    "register_file",
+    "list_ledger",
+    "sync_now",
+    "add_account",
+    "list_accounts",
+    "github_push",
+    "gdrive_upload",
+    "swp_query"
+  ]
+}

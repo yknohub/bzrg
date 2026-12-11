@@ -1,0 +1,63 @@
+{
+  "title": "📦 مدیر فایل‌ها، اکانت‌ها و سینک (SWP)",
+  "menu_cmd": "menu_swp",
+  "keywords": [
+    "فایل",
+    "سواپ",
+    "حجم",
+    "بکاپ",
+    "سینک",
+    "درایو",
+    "گیت",
+    "اکانت",
+    "swp",
+    "sync",
+    "github",
+    "drive",
+    "account"
+  ],
+  "buttons": [
+    [
+      {
+        "text": "📋 لیست فایل‌ها (Ledger)",
+        "tool": "list_ledger"
+      },
+      {
+        "text": "🔑 اکانت‌های متصل",
+        "tool": "list_accounts"
+      }
+    ],
+    [
+      {
+        "text": "🔄 اجرای سینک SWP",
+        "tool": "sync_now"
+      }
+    ]
+  ],
+  "commands": {
+    "cmd_swplist": {
+      "desc": "مشاهده لیست فایل‌های ثبت‌شده در SWP",
+      "tool": "list_ledger"
+    },
+    "cmd_swpaccs": {
+      "desc": "مشاهده اکانت‌های گیت‌هاب و گوگل درایو متصل به SWP",
+      "tool": "list_accounts"
+    },
+    "cmd_swpaddacc": {
+      "desc": "افزودن اکانت (مثال JSON: /cmd_swpaddacc {\"alias\":\"gh_primary\",\"provider\":\"github\",\"repo\":\"user/repo\",\"token\":\"ghp_...\"})",
+      "tool": "add_account"
+    },
+    "cmd_swpgh": {
+      "desc": "ارسال فایل به گیت‌هاب (مثال JSON: /cmd_swpgh {\"alias\":\"gh_primary\",\"path\":\"/srv/bzrg/storage/...\"})",
+      "tool": "github_push"
+    },
+    "cmd_swpgd": {
+      "desc": "آپلود فایل به گوگل درایو (مثال JSON: /cmd_swpgd {\"alias\":\"gd_primary\",\"path\":\"/srv/bzrg/storage/...\"})",
+      "tool": "gdrive_upload"
+    },
+    "cmd_swpsync": {
+      "desc": "اجرای دستی بکاپ و سینک SWP",
+      "tool": "sync_now"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "updated_at": "2026-12-02T23:26:29.704414+00:00",
+  "server": "mere-cat (127.0.77.1)",
+  "roles": {
+    "UAC": "United Against Chaos — حاکمیت، گلوگاه مجوزها، باتری کانال‌ها و خزانه توکن‌ها (پورت 7010)",
+    "DAV": "Devil's Advocate — تحلیلگر ریسک، آینده‌نگر افق‌های زمانی و مشاور معماری",
+    "Codr_Ment": "توسعه‌دهنده، دیباگر و خودترمیمی فنی سیستم (پورت 7100 و تایمر 4 ساعته)"
+  },
+  "storage_and_swp": {
+    "github_2_infra": {
+      "account": "gh-hrs2",
+      "repo": "h4st0r2/ccil-infra-clean",
+      "content": "سورس‌کد تمیز Python زیرساخت بدون کلیدها و دیتابیس‌های شخصی (.gitignore + .env.example)"
+    },
+    "github_3_assets": {
+      "account": "gh-hrs3",
+      "repo": "h4st0r3/ccil-assets-vault",
+      "content": "آرشیو چت‌ها، لاگ‌ها، نوتیف‌ها، گزارش‌های ment و کانتکست‌های فشرده ۱۲ ایجنت (تخلیه فایل‌های >30 روز)"
+    },
+    "compiled_context": "۱۲ فایل فشرده .min.txt در /srv/bzrg/pyvd/compiled_context برای کمترین مصرف توکن هر ایجنت"
+  },
+  "timers_and_watchdogs": [
+    "bzrg-watchdog.timer (هر 15 دقیقه بدون توکن + گزارش تحلیلی 24 ساعته DAV و dbugr)",
+    "bzrg-swp-runner.timer (هر 1 ساعت برای کامپایل کانتکست، تخلیه دیسک و بکاپ گیت‌هاب)",
+    "bzrg-dav-oracle.timer (هر 6 ساعت برای ارزیابی افق‌های زمانی T+24h/7d/30d)",
+    "bzrg-self-healer.timer (هر 4 ساعت برای پایش و خودترمیمی)"
+  ],
+  "channels": {
+    "mcpv1": "فعال و تست‌شده (End-to-End سبز)",
+    "mcpv2": "سهمیه پایه پر (100%) تا ریست شنبه 07:24 + پشتیبانی از ردیابی اعتبار اضافه",
+    "mcpv3": "آماده اتصال با توکن و لینک اختصاصی در خزانه UAC"
+  }
+}

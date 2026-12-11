@@ -1,0 +1,6 @@
+{
+  "bot": "crawlr-bot",
+  "agents": [
+    "intel/crawler"
+  ]
+}

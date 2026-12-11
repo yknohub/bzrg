@@ -1,0 +1,62 @@
+{
+  "crawler": {
+    "path": "/srv/bzrg/pyvd/compiled_context/crawler.min.txt",
+    "chars": 189,
+    "est_tokens": 47
+  },
+  "codr": {
+    "path": "/srv/bzrg/pyvd/compiled_context/codr.min.txt",
+    "chars": 115,
+    "est_tokens": 28
+  },
+  "dbugr": {
+    "path": "/srv/bzrg/pyvd/compiled_context/dbugr.min.txt",
+    "chars": 327,
+    "est_tokens": 81
+  },
+  "file_ops": {
+    "path": "/srv/bzrg/pyvd/compiled_context/file_ops.min.txt",
+    "chars": 295,
+    "est_tokens": 73
+  },
+  "img_studio": {
+    "path": "/srv/bzrg/pyvd/compiled_context/img_studio.min.txt",
+    "chars": 261,
+    "est_tokens": 65
+  },
+  "planner": {
+    "path": "/srv/bzrg/pyvd/compiled_context/planner.min.txt",
+    "chars": 118,
+    "est_tokens": 29
+  },
+  "swp": {
+    "path": "/srv/bzrg/pyvd/compiled_context/swp.min.txt",
+    "chars": 345,
+    "est_tokens": 86
+  },
+  "ment": {
+    "path": "/srv/bzrg/pyvd/compiled_context/ment.min.txt",
+    "chars": 1654,
+    "est_tokens": 413
+  },
+  "gate": {
+    "path": "/srv/bzrg/pyvd/compiled_context/gate.min.txt",
+    "chars": 12,
+    "est_tokens": 3
+  },
+  "intel": {
+    "path": "/srv/bzrg/pyvd/compiled_context/intel.min.txt",
+    "chars": 12,
+    "est_tokens": 3
+  },
+  "prism": {
+    "path": "/srv/bzrg/pyvd/compiled_context/prism.min.txt",
+    "chars": 12,
+    "est_tokens": 3
+  },
+  "main-runtime": {
+    "path": "/srv/bzrg/pyvd/compiled_context/main-runtime.min.txt",
+    "chars": 778,
+    "est_tokens": 194
+  }
+}

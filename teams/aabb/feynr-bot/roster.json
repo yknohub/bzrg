@@ -1,0 +1,8 @@
+{
+  "bot": "feynr-bot",
+  "agents": [
+    "intel/paperbot",
+    "intel/feynman",
+    "muss/file_ops"
+  ]
+}

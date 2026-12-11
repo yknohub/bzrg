@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "teams": [
+    "atsh",
+    "aabb",
+    "baad",
+    "khak"
+  ],
+  "policies": {
+    "history": {
+      "tag": "[تاریخچه]",
+      "retention": "persistent",
+      "backup": "weekly_drive"
+    },
+    "files": {
+      "tag": "[فایل‌های ساخته‌شده]",
+      "retention": "swp_managed",
+      "register_required": true
+    },
+    "work": {
+      "tag": "[موقت]",
+      "retention": "purge_periodic"
+    },
+    "logs": {
+      "tag": "[لاگ]",
+      "retention": "purge_after_daily_report"
+    },
+    "daily": {
+      "tag": "[گزارش روزانه]",
+      "retention": "cold_daily_then_purge",
+      "drive_prefix": "gd-hrs1:bzrg-daily-reports"
+    },
+    "storage": {
+      "tag": "[انبار اشتراکی]",
+      "retention": "team_shared"
+    }
+  }
+}

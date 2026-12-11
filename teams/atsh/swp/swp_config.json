@@ -1,0 +1,147 @@
+{
+  "schema_version": 2,
+  "server_id": "mere-cat",
+  "allowed_roots": [
+    "/srv/bzrg",
+    "/etc/nginx/conf.d",
+    "/etc/systemd/system",
+    "/var/www/bzrg-exports"
+  ],
+  "security_excludes": [
+    ".env",
+    "*.env",
+    "*.pem",
+    "*.key",
+    "*.db",
+    "*.log",
+    "__pycache__",
+    ".git",
+    "vault"
+  ],
+  "limits": {
+    "max_ram_mb": 300,
+    "cmd_timeout_sec": 120,
+    "uac_timeout_sec": 8
+  },
+  "repos": {
+    "core_private": {
+      "label": "GitHub #2 Private (bzrg-ai-p Core & Defaults)",
+      "account_alias": "gh-hrs2",
+      "vault_token_key": "<REPLACE_WITH_VAULT_TOKEN_KEY>",
+      "local_dir": "/srv/bzrg/release/ccil-ai",
+      "remote_url": "https://github.com/h4st0r2/bzrg-ai-p.git",
+      "branch": "main",
+      "sources": [
+        {
+          "src": "/srv/bzrg/bots",
+          "dst": "bots",
+          "exclude": [
+            ".env",
+            "*.env",
+            "state.json"
+          ]
+        },
+        {
+          "src": "/srv/bzrg/services",
+          "dst": "services",
+          "exclude": [
+            "vault",
+            "staging",
+            "raw",
+            "logs",
+            "offload",
+            "compiled",
+            ".env",
+            "*.env",
+            "*.db",
+            "*.log"
+          ]
+        },
+        {
+          "src": "/srv/bzrg/pyvd/docs",
+          "dst": "docs"
+        }
+      ]
+    },
+    "personal_memory": {
+      "label": "GitHub #3 Private (bzrg-mmory: Skills, Personas & LTM)",
+      "account_alias": "gh-hrs3",
+      "vault_token_key": "<REPLACE_WITH_VAULT_TOKEN_KEY>",
+      "local_dir": "/srv/bzrg/teams/atsh/swp/staging/repo-mmory",
+      "remote_url": "https://github.com/h4st0r3/bzrg-mmory.git",
+      "branch": "main",
+      "sources": [
+        {
+          "src": "/srv/bzrg/teams/aabb/history/ltm_memory.json",
+          "dst": "memory/muss_ltm.json",
+          "optional": true
+        },
+        {
+          "src": "/srv/bzrg/teams/aabb/ment/persona.md",
+          "dst": "personas/ment_persona.md"
+        },
+        {
+          "src": "/srv/bzrg/teams/baad/gate/workspace/SOUL.md",
+          "dst": "personas/gate_soul.md",
+          "optional": true
+        },
+        {
+          "src": "/srv/bzrg/agents",
+          "dst": "skills_snapshot",
+          "exclude": [
+            "__pycache__",
+            "*.pyc",
+            "*.bin",
+            "learned",
+            "*.db",
+            "*.log",
+            ".env"
+          ]
+        }
+      ]
+    },
+    "yearly_history": {
+      "label": "GitHub #3 Private (bzrg-history-2026: Dynamic Yearly Archive)",
+      "account_alias": "gh-hrs3",
+      "vault_token_key": "<REPLACE_WITH_VAULT_TOKEN_KEY>",
+      "repo_template": "bzrg-history-{year}",
+      "local_dir": "/srv/bzrg/teams/atsh/swp/staging/repo-history-2026",
+      "remote_url": "https://github.com/h4st0r3/bzrg-history-2026.git",
+      "branch": "main",
+      "sources": [
+        {
+          "src": "/var/www/bzrg-exports/sessions",
+          "dst": "sessions",
+          "optional": true
+        },
+        {
+          "src": "/srv/bzrg/pyvd/compiled_context",
+          "dst": "compiled_context"
+        }
+      ]
+    }
+  },
+  "drives": {
+    "hot_offload": {
+      "label": "GDrive #1 (Hot Offload)",
+      "vault_sa_key": "gdrive_sa_primary",
+      "folder_id": "",
+      "watch_dirs": [
+        "/srv/bzrg/teams/atsh/swp/offload/inbox",
+        "/srv/bzrg/teams/atsh/swp/offload/nullclaw-out"
+      ],
+      "min_age_minutes": 30,
+      "delete_after_upload": true
+    },
+    "cold_archive": {
+      "label": "GDrive #2 (Cold Archive)",
+      "vault_sa_key": "gdrive_sa_archive",
+      "folder_id": "",
+      "archive_sources": [
+        "/srv/bzrg/teams/atsh/history/uac_compiled.db",
+        "/srv/bzrg/teams/atsh/dav/compiled/oracle.db",
+        "/srv/bzrg/teams/aabb/daily/ment_reports/latest.json"
+      ]
+    }
+  }
+}

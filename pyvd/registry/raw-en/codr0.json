@@ -1,0 +1,54 @@
+{
+  "agent_id": "codr0",
+  "team": "muss",
+  "connections": [
+    {
+      "id": "codr0-mcp",
+      "type": "mcp",
+      "endpoint": "http://127.0.77.1:7100/mcp/",
+      "access": "granted",
+      "risk": "GREEN",
+      "l2": "L2/mcp-codr0.md",
+      "battery_cost": 1.0
+    }
+  ],
+  "gateways": [
+    {
+      "domain": "api.telegram.org",
+      "access": "granted_via_gateway",
+      "risk": "GREEN",
+      "budget_cost": 0.0,
+      "battery_cost": 1.0
+    },
+    {
+      "domain": "outbound-any",
+      "access": "uac_required",
+      "risk": "RED",
+      "budget_cost": 1.0,
+      "battery_cost": 15.0
+    }
+  ],
+  "catalog": [
+    {
+      "id": "gw_queue_read",
+      "kind": "mcp_tool",
+      "access": "granted",
+      "risk": "GREEN",
+      "battery_cost": 1.0
+    },
+    {
+      "id": "gw_telegram_send",
+      "kind": "mcp_tool",
+      "access": "granted",
+      "risk": "GREEN",
+      "battery_cost": 1.0
+    },
+    {
+      "id": "nullclaw_dispatch",
+      "kind": "mcp_tool",
+      "access": "uac_required",
+      "risk": "RED",
+      "battery_cost": 15.0
+    }
+  ]
+}

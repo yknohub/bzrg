@@ -1,0 +1,29 @@
+{
+  "title": "💻 کدنویس و توسعه‌دهنده (codr)",
+  "menu_cmd": "menu_codr",
+  "keywords": [
+    "کد",
+    "برنامه",
+    "توسعه",
+    "جستجو",
+    "فایل",
+    "اسکریپت",
+    "code",
+    "codr",
+    "search"
+  ],
+  "buttons": [
+    [
+      {
+        "text": "🧰 جستجو در کدها (code_search)",
+        "tool": "code_search"
+      }
+    ]
+  ],
+  "commands": {
+    "cmd_codesearch": {
+      "desc": "جستجوی عبارت داخل کدهای پایتون",
+      "tool": "code_search"
+    }
+  }
+}

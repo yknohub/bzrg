@@ -1,0 +1,9 @@
+{
+  "274004907": {
+    "name": "Hamidreza",
+    "role": "admin",
+    "daily_image_limit": 999,
+    "can_use_council": true,
+    "tone": "direct_peer"
+  }
+}

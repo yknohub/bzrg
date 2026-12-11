@@ -1,0 +1,38 @@
+{
+  "title": "🎨 استودیو تصویر و رسانه (img_studio)",
+  "menu_cmd": "menu_img",
+  "keywords": [
+    "عکس",
+    "تصویر",
+    "تبدیل",
+    "فرمت",
+    "وبپی",
+    "گالری",
+    "image",
+    "img",
+    "webp",
+    "convert"
+  ],
+  "buttons": [
+    [
+      {
+        "text": "🖼️ گالری تصاویر",
+        "tool": "img_gallery"
+      },
+      {
+        "text": "🔄 تبدیل فرمت تصویر (img_convert)",
+        "tool": "img_convert"
+      }
+    ]
+  ],
+  "commands": {
+    "cmd_gallery": {
+      "desc": "مشاهده لیست تصاویر در دایرکتوری img_studio",
+      "tool": "img_gallery"
+    },
+    "cmd_imgconv": {
+      "desc": "تبدیل فرمت تصویر به WebP (مثال: /cmd_imgconv /srv/bzrg/storage/...)",
+      "tool": "img_convert"
+    }
+  }
+}

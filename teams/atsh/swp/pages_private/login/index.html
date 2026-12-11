@@ -1,0 +1,24 @@
+<!doctype html><html lang="fa" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ورود به صفحات خصوصی CCIL</title>
+<style>body{font-family:Tahoma,sans-serif;background:#0f172a;color:#e2e8f0;display:flex;justify-content:center;align-items:center;min-height:100vh;margin:0}
+.box{background:#1e293b;padding:24px;border-radius:12px;width:320px;box-shadow:0 8px 30px rgba(0,0,0,.4)}
+input,button{width:100%;padding:10px;margin:8px 0;border-radius:8px;border:1px solid #334155;box-sizing:border-box}
+input{background:#0f172a;color:#fff}button{background:#0284c7;color:#fff;border:none;cursor:pointer;font-weight:bold}
+#msg{font-size:13px;color:#38bdf8;margin-top:8px}</style></head>
+<body><div class="box"><h3>🔐 ورود با کد تلگرام</h3>
+<input id="email" type="email" placeholder="ایمیل ادمین">
+<button onclick="sendOtp()">ارسال کد به تلگرام</button>
+<input id="code" type="text" placeholder="کد ۶ رقمی">
+<button onclick="verifyOtp()">تأیید و ورود</button>
+<div id="msg"></div></div>
+<script>
+async function sendOtp(){
+  const r = await fetch("/api/otp-start",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({email:email.value})});
+  const d = await r.json(); msg.innerText = d.ok ? "✅ کد به تلگرام ارسال شد." : "❌ " + (d.error||"خطا");
+}
+async function verifyOtp(){
+  const r = await fetch("/api/otp-verify",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({email:email.value,code:code.value})});
+  const d = await r.json(); if(d.ok){location.href="/";} else {msg.innerText = "❌ " + (d.error||"کد نامعتبر");}
+}
+</script></body></html>

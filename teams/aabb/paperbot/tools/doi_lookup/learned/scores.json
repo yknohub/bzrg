@@ -1,0 +1,8 @@
+{
+  "runs": 11,
+  "wins": 11,
+  "rules": {
+    "استفاده همزمان از CrossRef و Semantic Scholar پوشش متادیتا و لینک OA را به حداکثر می‌رساند.": 6,
+    "Verify DOIs via CrossRef/S2 API before citing.": 1
+  }
+}

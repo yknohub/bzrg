@@ -1,0 +1,53 @@
+{
+  "title": "📚 کالبدشکافی مقاله (PaperBot)",
+  "menu_cmd": "menu_paperbot",
+  "keywords": [
+    "مقاله",
+    "paper",
+    "doi",
+    "pdf",
+    "پادکست",
+    "podcast",
+    "تحقیق"
+  ],
+  "buttons": [
+    [
+      {
+        "text": "🔍 جستجو با DOI",
+        "cmd": "cmd_doi"
+      },
+      {
+        "text": "📥 دانلود مقاله",
+        "cmd": "cmd_fetch"
+      }
+    ],
+    [
+      {
+        "text": "✂️ تقسیم به بخش‌ها",
+        "cmd": "cmd_chunk"
+      },
+      {
+        "text": "🎙️ ساخت پادکست",
+        "cmd": "cmd_podcast"
+      }
+    ]
+  ],
+  "commands": {
+    "cmd_doi": {
+      "desc": "جستجوی متادیتا با DOI (مثال: /cmd_doi 10.1038/s41586-021-03819-2)",
+      "tool": "doi_lookup"
+    },
+    "cmd_fetch": {
+      "desc": "دانلود PDF مقاله",
+      "tool": "paper_fetch"
+    },
+    "cmd_chunk": {
+      "desc": "تقسیم مقاله به بخش‌های منطقی",
+      "tool": "paper_chunk"
+    },
+    "cmd_podcast": {
+      "desc": "تولید پادکست/خلاصه مقاله در Telegraph",
+      "tool": "paper_podcast"
+    }
+  }
+}

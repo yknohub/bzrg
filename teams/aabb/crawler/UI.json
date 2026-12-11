@@ -1,0 +1,49 @@
+{
+  "title": "🕷️ خزنده و پژوهشگر (Crawlr)",
+  "menu_cmd": "menu_crawler",
+  "keywords": [
+    "کرال",
+    "وب",
+    "سایت",
+    "لینک",
+    "مقاله",
+    "گیت",
+    "مخزن",
+    "سرچ",
+    "crawl",
+    "scrape",
+    "github"
+  ],
+  "buttons": [
+    [
+      {
+        "text": "🌐 استخراج متن (web_extract)",
+        "tool": "web_extract"
+      },
+      {
+        "text": "🔗 نقشه لینک‌ها (link_mapper)",
+        "tool": "link_mapper"
+      }
+    ],
+    [
+      {
+        "text": "🔎 جستجوی گیت‌هاب (gh_search)",
+        "tool": "gh_search"
+      }
+    ]
+  ],
+  "commands": {
+    "cmd_crawl": {
+      "desc": "استخراج متن تمیز از یک لینک وب (مثال: /cmd_crawl https://...)",
+      "tool": "web_extract"
+    },
+    "cmd_gh": {
+      "desc": "جستجوی مخازن گیت‌هاب (مثال: /cmd_gh mcp python)",
+      "tool": "gh_search"
+    },
+    "cmd_links": {
+      "desc": "استخراج تمام لینک‌های داخلی و خارجی یک سایت (مثال: /cmd_links https://...)",
+      "tool": "link_mapper"
+    }
+  }
+}

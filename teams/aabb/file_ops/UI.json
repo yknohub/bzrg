@@ -1,0 +1,57 @@
+{
+  "title": "📄 پردازش فایل، اسناد و پادکست (file_ops)",
+  "menu_cmd": "menu_files",
+  "keywords": [
+    "فایل",
+    "تبدیل",
+    "پادکست",
+    "صوتی",
+    "نوتبوک",
+    "سند",
+    "html",
+    "podcast",
+    "nlm",
+    "file",
+    "convert"
+  ],
+  "buttons": [
+    [
+      {
+        "text": "🎙️ ساخت پادکست (NotebookLM)",
+        "tool": "nlm_podcast"
+      },
+      {
+        "text": "🌐 تبدیل به HTML (doc_pack)",
+        "tool": "doc_pack"
+      }
+    ],
+    [
+      {
+        "text": "📝 ساخت فایل متنی (text_bundle)",
+        "tool": "text_bundle"
+      },
+      {
+        "text": "🔍 مشخصات فایل (file_info)",
+        "tool": "file_info"
+      }
+    ]
+  ],
+  "commands": {
+    "cmd_podcast": {
+      "desc": "ساخت پادکست صوتی از لینک یا فایل (مثال: /cmd_podcast https://...)",
+      "tool": "nlm_podcast"
+    },
+    "cmd_html": {
+      "desc": "تبدیل فایل مارک‌داون یا متن به HTML (مثال: /cmd_html /srv/bzrg/storage/...)",
+      "tool": "doc_pack"
+    },
+    "cmd_mkfile": {
+      "desc": "ساخت فایل مارک‌داون و ثبت در SWP",
+      "tool": "text_bundle"
+    },
+    "cmd_finfo": {
+      "desc": "بررسی حجم و ثبت فایل در SWP",
+      "tool": "file_info"
+    }
+  }
+}

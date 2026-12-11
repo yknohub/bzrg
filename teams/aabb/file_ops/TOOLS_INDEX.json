@@ -1,0 +1,9 @@
+{
+  "agent": "muss/file_ops",
+  "tools": [
+    "text_bundle",
+    "file_info",
+    "nlm_podcast",
+    "doc_pack"
+  ]
+}

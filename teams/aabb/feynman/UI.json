@@ -1,0 +1,46 @@
+{
+  "title": "🎓 معلم فاینمن و خردکن مقاله (Feynman)",
+  "menu_cmd": "menu_feynman",
+  "keywords": [
+    "فاینمن",
+    "توضیح",
+    "فرمول",
+    "لقمه",
+    "feynman",
+    "feynr",
+    "پادکست",
+    "مفهوم"
+  ],
+  "buttons": [
+    [
+      {
+        "text": "📑 برش سکشن‌های PDF",
+        "cmd": "cmd_sections"
+      },
+      {
+        "text": "🌳 درخت پیش‌نیازها",
+        "cmd": "cmd_tree"
+      }
+    ],
+    [
+      {
+        "text": "🧪 توضیح فاینمن + فرمول",
+        "cmd": "cmd_explain"
+      }
+    ]
+  ],
+  "commands": {
+    "cmd_sections": {
+      "desc": "استخراج و برش سکشن‌های مقاله PDF روی دیسک",
+      "tool": "pdf_sections"
+    },
+    "cmd_tree": {
+      "desc": "ساخت درخت مفاهیم پیش‌نیاز از چکیده و مقدمه",
+      "tool": "concept_tree"
+    },
+    "cmd_explain": {
+      "desc": "توضیح ۳لایه (شهودی + فرمول + پادکست) یک سکشن",
+      "tool": "feynman_explain"
+    }
+  }
+}

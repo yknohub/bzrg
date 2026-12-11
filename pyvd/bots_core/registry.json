@@ -1,0 +1,32 @@
+{
+  "codr-bot": {
+    "token_env": "<REPLACE_WITH_TOKEN_ENV>",
+    "chat_id": 274004907
+  },
+  "blendr-bot": {
+    "token_env": "<REPLACE_WITH_TOKEN_ENV>",
+    "chat_id": 274004907
+  },
+  "crawlr-bot": {
+    "token_env": "<REPLACE_WITH_TOKEN_ENV>",
+    "chat_id": 274004907
+  },
+  "feynr-bot": {
+    "token_env": "<REPLACE_WITH_TOKEN_ENV>",
+    "chat_id": 274004907
+  },
+  "uac-bot": {
+    "token_env": "<REPLACE_WITH_TOKEN_ENV>",
+    "chat_id": 274004907
+  },
+  "daily-bot": {
+    "label": "بات روزمرگی",
+    "service": "bzrg-dailybot",
+    "port": 7042,
+    "chat_id": 274004907,
+    "bot_token_key": "<REPLACE_WITH_BOT_TOKEN_KEY>",
+    "webhook_secret_key": "<REPLACE_WITH_WEBHOOK_SECRET_KEY>",
+    "storage_bot_token_key": "<REPLACE_WITH_STORAGE_BOT_TOKEN_KEY>",
+    "storage_webhook_secret_key": "<REPLACE_WITH_STORAGE_WEBHOOK_SECRET_KEY>"
+  }
+}

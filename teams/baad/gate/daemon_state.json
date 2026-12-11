@@ -1,0 +1,11 @@
+{
+  "status": "running",
+  "gateway": "127.0.77.1:7200",
+  "tunnel_provider": "none",
+  "tunnel_url": null,
+  "components": [
+    {"name": "gateway", "running": true, "restart_count": 0},
+    {"name": "channels", "running": true, "restart_count": 0},
+    {"name": "scheduler", "running": true, "restart_count": 0}
+  ]
+}

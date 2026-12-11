@@ -1,0 +1,7 @@
+{
+  "bot": "blendr-bot",
+  "agents": [
+    "muss/file_ops",
+    "muss/img_studio"
+  ]
+}
