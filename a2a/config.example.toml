@@ -1,0 +1,18 @@
+[providers.models.openai.fcc_router]
+uri = "http://127.0.77.1:7820/v1"
+api_key = "<SET_IN_LOCAL_CONFIG>"
+model = "balanced"
+
+[risk_profiles.secretary_safe]
+level = "supervised"
+block_high_risk_commands = true
+allowed_roots = ["/srv/bzrg/a2a", "/srv/bzrg/pyvd"]
+
+[agents.secretary]
+enabled = true
+model_provider = "openai.fcc_router"
+risk_profile = "secretary_safe"
+
+[gateway]
+host = "127.0.77.1"
+port = 7830

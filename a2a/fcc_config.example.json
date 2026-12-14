@@ -1,0 +1,63 @@
+{
+  "listen_host": "127.0.77.1",
+  "listen_port": 7820,
+  "upstream_base": "http://127.0.77.1:7800",
+  "api_keys": [],
+  "default_effort": "from_client",
+  "max_concurrency": 8,
+  "rpm_limit": 120,
+  "max_tool_chars": 6000,
+  "tiers": {
+    "fast": {
+      "models": [
+        "oc/deepseek-v4.1-flash-free",
+        "gemini-2.5-flash",
+        "fast"
+      ],
+      "effort": "low"
+    },
+    "haiku": {
+      "models": [
+        "oc/deepseek-v4.1-flash-free",
+        "gemini-2.5-flash",
+        "fast"
+      ],
+      "effort": "low"
+    },
+    "balanced": {
+      "models": [
+        "oc/deepseek-v4.1-flash-free",
+        "gemini-2.5-flash"
+      ],
+      "effort": "medium"
+    },
+    "sonnet": {
+      "models": [
+        "oc/deepseek-v4.1-flash-free",
+        "gemini-2.5-flash"
+      ],
+      "effort": "medium"
+    },
+    "deep": {
+      "models": [
+        "gemini-2.5-flash",
+        "oc/deepseek-v4.1-flash-free"
+      ],
+      "effort": "high"
+    },
+    "opus": {
+      "models": [
+        "gemini-2.5-flash",
+        "oc/deepseek-v4.1-flash-free"
+      ],
+      "effort": "high"
+    },
+    "free": {
+      "models": [
+        "oc/deepseek-v4.1-flash-free",
+        "fast"
+      ],
+      "effort": "inherit"
+    }
+  }
+}
